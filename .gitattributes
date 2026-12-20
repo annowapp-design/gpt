@@ -1,0 +1,2 @@
+jiewan/downloads/*.zip filter=lfs diff=lfs merge=lfs -text
+jiewan/downloads/*.mp4 filter=lfs diff=lfs merge=lfs -text
